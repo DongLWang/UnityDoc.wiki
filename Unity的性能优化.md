@@ -7,6 +7,6 @@
 ### UI模块
 动态元素和静态元素进行分离，放在不同的画板中(如NGUI中的UIPanel，动态元素变化后，是以一个UIPanel为单位进行重建的)，按频率将动态元素放在同一个画板中，并控制同一个画板中动态元素的数量。
 ### 加载模块
-卸载(场景卸载后，引擎会Destroy掉未标识为DontDestroyOnLoad的GameObject和Component,此时的性能开销主要取决于OnDestroy中的逻辑代码，另外，Resource.UnloadUnusedAssets的调用通常消耗较大，主要取决于当前场景中Asset和Object的数量。)
+卸载(场景卸载后，引擎会Destroy掉未标识为DontDestroyOnLoad的GameObject和Component,此时的性能开销主要取决于OnDestroy中的逻辑代码，另外，Resource.UnloadUnusedAssets的调用通常消耗较大，主要取决于当前场景中Asset和Object的数量。)，加载(加载方式、资源类型和资源格式不同，加载的效率也不同)，实例化(实例化的消耗主要取决于实例化时所依赖资源的加载情况以及序列化的数量)。
 ## GPU
 ## 内存
