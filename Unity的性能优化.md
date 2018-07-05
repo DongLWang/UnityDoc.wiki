@@ -3,6 +3,6 @@
 ## CPU
 主要可以分为引擎模块性能开销和自身代码性能开销，其中引擎模块又可以分为渲染模块、动画模块、UI模块、粒子系统、物理模块、加载模块和GC调用等。
 ### 渲染模块
-主要是降低DrawCall、简化资源、Lod、Occlusion culling和Culling Distance等等。
+主要是降低DrawCall(利用unity的动态合批和静态合批，减少材质种类，合并贴图等)、简化资源(监测每帧的三角形面数，顶点数，网格资源，文理资源的使用等)、Lod、Occlusion culling和Culling Distance等等。
 ## GPU
 ## 内存
